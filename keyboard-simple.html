@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="键作 K67 三模机械键盘卡片：75% 紧凑配列、gasket 五层消音、热插拔，约 300 小时续航。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef1f7">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a10">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ff'/%3E%3Cstop offset='.5' stop-color='%236a8dff'/%3E%3Cstop offset='1' stop-color='%23e85dff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230a0a10'/%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='sans-serif' font-size='30' font-weight='700' fill='url(%23g)' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+  <title>键作 K67 三模机械键盘 · 商品介绍</title>
+  <style>
+    /* 变量体系与 keyboard.html 长页保持一致：默认暗色，light 偏好下反转 */
+    :root {
+      --bg: #0a0a10;
+      --bg-2: #101018;
+      --card-solid: #14141d;
+      --text: #f2f3f8;
+      --text-secondary: #9a9bb0;
+      --text-dim: #6c6d82;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-glow: rgba(106, 141, 255, 0.28);
+      --focus: #22d3ff;
+      --mono: "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace;
+      /* 霓虹强调：青 → 蓝 → 品红 */
+      --c-cyan: #22d3ff;
+      --c-blue: #6a8dff;
+      --c-magenta: #e85dff;
+      --grad: linear-gradient(100deg, var(--c-cyan), var(--c-blue) 48%, var(--c-magenta));
+      --glow-blue: rgba(106, 141, 255, 0.45);
+      --glow-magenta: rgba(232, 93, 255, 0.4);
+      --halo-near: rgba(34, 211, 255, 0.2);
+      --halo-far: rgba(232, 93, 255, 0.16);
+      --shadow-ambient: 0 24px 60px rgba(0, 0, 0, 0.55);
+      --price-fill: #eaf6ff;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #eef1f7;
+        --bg-2: #e4e8f2;
+        --card-solid: #ffffff;
+        --text: #14151f;
+        --text-secondary: #565a6e;
+        --text-dim: #8a8ea0;
+        --border: rgba(20, 21, 31, 0.1);
+        --border-glow: rgba(106, 141, 255, 0.35);
+        --focus: #3b6fe0;
+        --glow-blue: rgba(106, 141, 255, 0.28);
+        --glow-magenta: rgba(200, 80, 230, 0.22);
+        --halo-near: rgba(34, 160, 255, 0.16);
+        --halo-far: rgba(220, 80, 250, 0.14);
+        --shadow-ambient: 0 24px 60px rgba(20, 26, 48, 0.14);
+        --price-fill: #1c2340;
+      }
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(55% 45% at 12% 8%, var(--halo-near), transparent 70%),
+        radial-gradient(50% 42% at 92% 88%, var(--halo-far), transparent 72%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+      background-attachment: fixed;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      max-width: 380px;
+      padding: 44px 36px 32px;
+      text-align: center;
+      background: var(--card-solid);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow-ambient);
+      overflow: hidden;
+    }
+
+    /* 卡片顶部一条霓虹光带，呼应长页 topbar */
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--grad);
+      opacity: 0.75;
+    }
+
+    .product-icon {
+      position: relative;
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+    }
+
+    /* 双层光晕：近处青蓝、远处品红 */
+    .product-icon::before,
+    .product-icon::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .product-icon::before {
+      background: radial-gradient(closest-side, var(--halo-near), transparent 72%);
+    }
+
+    .product-icon::after {
+      inset: 14%;
+      background: radial-gradient(closest-side, var(--halo-far), transparent 70%);
+      filter: blur(8px);
+    }
+
+    .product-icon svg {
+      position: relative;
+      width: 104px;
+      height: 104px;
+      filter: drop-shadow(0 0 18px var(--glow-blue));
+    }
+
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      color: var(--c-cyan);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: var(--mono);
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      margin-bottom: 10px;
+      background-image: var(--grad);
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 16px var(--glow-blue));
+      animation: hue-flow 9s linear infinite;
+    }
+
+    @keyframes hue-flow {
+      to { background-position: 200% 0; }
+    }
+
+    .desc {
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+      margin-bottom: 28px;
+    }
+
+    .price {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .price-label {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      color: var(--text-dim);
+    }
+
+    .price strong {
+      font-family: var(--mono);
+      font-size: 38px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1;
+      color: var(--price-fill);
+      text-shadow: 0 0 22px var(--glow-magenta);
+    }
+
+    .price .yen {
+      font-size: 0.55em;
+      margin-right: 2px;
+      color: var(--c-magenta);
+    }
+
+    .cta {
+      display: block;
+      padding: 14px 22px;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      color: #ffffff;
+      background: var(--grad);
+      background-size: 180% 100%;
+      border-radius: 999px;
+      box-shadow: 0 8px 22px rgba(106, 141, 255, 0.35);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(106, 141, 255, 0.45);
+    }
+
+    .cta:active {
+      transform: translateY(0) scale(0.98);
+      box-shadow: 0 4px 12px rgba(106, 141, 255, 0.35);
+    }
+
+    .cta:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .note {
+      margin-top: 18px;
+      font-size: 12px;
+      color: var(--text-dim);
+    }
+
+    /* 错位入场：图标 → 标签/标题/简介 → 价格 → 按钮，各差 60ms */
+    .rise {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: rise 0.55s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+    }
+
+    .product-icon { animation-delay: 0ms; }
+    .eyebrow { animation-delay: 60ms; }
+    /* h1 同时承担入场与渐变流动：两个动画并列、各自独立计时（特异性高于 .rise，避免简写覆盖） */
+    h1.rise {
+      animation:
+        rise 0.55s cubic-bezier(0.22, 0.61, 0.36, 1) 120ms both,
+        hue-flow 9s linear infinite;
+    }
+    .desc { animation-delay: 180ms; }
+    .price { animation-delay: 240ms; }
+    .cta-row { animation-delay: 300ms; }
+    .note { animation-delay: 360ms; }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rise {
+        opacity: 1;
+        transform: none;
+        animation: none;
+      }
+      h1.rise {
+        animation: none;
+      }
+      .cta {
+        transition: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 36px 26px 28px;
+        border-radius: 20px;
+      }
+      .product-icon {
+        width: 116px;
+        height: 116px;
+        margin-bottom: 24px;
+      }
+      .product-icon svg {
+        width: 92px;
+        height: 92px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="product-icon rise" aria-hidden="true">
+      <svg viewBox="0 0 240 240" role="presentation" focusable="false">
+        <defs>
+          <linearGradient id="kbd" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#22d3ff"></stop>
+            <stop offset="0.5" stop-color="#6a8dff"></stop>
+            <stop offset="1" stop-color="#e85dff"></stop>
+          </linearGradient>
+        </defs>
+        <!-- 外壳 -->
+        <rect x="22" y="74" width="196" height="104" rx="20" fill="url(#kbd)" opacity="0.12"></rect>
+        <rect x="22" y="74" width="196" height="104" rx="20" fill="none" stroke="url(#kbd)" stroke-width="7"></rect>
+        <!-- RGB 灯条 -->
+        <rect x="40" y="88" width="160" height="5" rx="2.5" fill="url(#kbd)"></rect>
+        <!-- 键帽：三行小键 + 底行功能键与空格 -->
+        <g fill="#ffffff" opacity="0.55">
+          <rect x="40" y="102" width="15.5" height="12" rx="4"></rect>
+          <rect x="60.5" y="102" width="15.5" height="12" rx="4"></rect>
+          <rect x="81" y="102" width="15.5" height="12" rx="4"></rect>
+          <rect x="101.5" y="102" width="15.5" height="12" rx="4"></rect>
+          <rect x="122" y="102" width="15.5" height="12" rx="4"></rect>
+          <rect x="142.5" y="102" width="15.5" height="12" rx="4"></rect>
+          <rect x="163" y="102" width="15.5" height="12" rx="4"></rect>
+          <rect x="183.5" y="102" width="15.5" height="12" rx="4"></rect>
+
+          <rect x="40" y="120" width="15.5" height="12" rx="4"></rect>
+          <rect x="60.5" y="120" width="15.5" height="12" rx="4"></rect>
+          <rect x="81" y="120" width="15.5" height="12" rx="4"></rect>
+          <rect x="101.5" y="120" width="15.5" height="12" rx="4"></rect>
+          <rect x="122" y="120" width="15.5" height="12" rx="4"></rect>
+          <rect x="142.5" y="120" width="15.5" height="12" rx="4"></rect>
+          <rect x="163" y="120" width="15.5" height="12" rx="4"></rect>
+          <rect x="183.5" y="120" width="15.5" height="12" rx="4"></rect>
+
+          <rect x="40" y="138" width="15.5" height="12" rx="4"></rect>
+          <rect x="60.5" y="138" width="15.5" height="12" rx="4"></rect>
+          <rect x="81" y="138" width="15.5" height="12" rx="4"></rect>
+          <rect x="101.5" y="138" width="15.5" height="12" rx="4"></rect>
+          <rect x="122" y="138" width="15.5" height="12" rx="4"></rect>
+          <rect x="142.5" y="138" width="15.5" height="12" rx="4"></rect>
+          <rect x="163" y="138" width="15.5" height="12" rx="4"></rect>
+          <rect x="183.5" y="138" width="15.5" height="12" rx="4"></rect>
+
+          <rect x="40" y="156" width="22" height="12" rx="4"></rect>
+          <rect x="68" y="156" width="16" height="12" rx="4"></rect>
+          <rect x="90" y="156" width="62" height="12" rx="4"></rect>
+          <rect x="158" y="156" width="16" height="12" rx="4"></rect>
+          <rect x="180" y="156" width="18" height="12" rx="4"></rect>
+        </g>
+      </svg>
+    </div>
+    <p class="eyebrow rise">三模机械键盘</p>
+    <h1 class="rise">K67</h1>
+    <p class="desc rise">Gasket 五层消音，三模热插拔，关灯续航约 300 小时。</p>
+    <p class="price rise">
+      <span class="price-label">到手价</span>
+      <strong><span class="yen">¥</span>499</strong>
+    </p>
+    <div class="cta-row rise">
+      <a class="cta" href="keyboard.html">查看详情</a>
+      <p class="note">演示用示例商品，价格为示例数据</p>
+    </div>
+  </main>
+</body>
+</html>
