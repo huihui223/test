@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="轻跃 Fit 800 运动直饮水杯：tritan 透明杯身、一键弹盖直饮/吸管双模式、刻度提醒、提环背带、耐摔抗味，健身通勤随手喝够水。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f7f9">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c1c1e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232ec5a8'/%3E%3Cstop offset='1' stop-color='%234a9df5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='32' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='sans-serif' font-size='26' font-weight='600' fill='white' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+  <title>轻跃 Fit 800 运动直饮水杯 · 商品介绍</title>
+  <link rel="stylesheet" href="common.css">
+  <style>
+    :root {
+      --border: rgba(0, 0, 0, 0.08);
+      --bar-bg: rgba(246, 247, 249, 0.82);
+      --halo: rgba(46, 197, 168, 0.28);
+      --accent: #2ec5a8;
+      --accent-2: #4a9df5;
+      --glass: rgba(255, 255, 255, 0.55);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --border: rgba(255, 255, 255, 0.1);
+        --bar-bg: rgba(28, 28, 30, 0.82);
+        --halo: rgba(46, 197, 168, 0.18);
+        --glass: rgba(255, 255, 255, 0.08);
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 72px;
+    }
+
+    body {
+      line-height: 1.6;
+      background-attachment: fixed;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--bar-bg);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .anchors {
+      display: flex;
+      gap: 22px;
+    }
+
+    .anchors a {
+      font-size: 14px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+    }
+
+    .anchors a:hover,
+    .anchors a[aria-current="true"] {
+      color: var(--text);
+    }
+
+    .anchors a[aria-current="true"] {
+      font-weight: 600;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+      padding: 96px 0 88px;
+    }
+
+    .eyebrow {
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 6.5vw, 68px);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+
+    .lede {
+      max-width: 32ch;
+      font-size: 17px;
+      color: var(--text-secondary);
+      margin-bottom: 32px;
+    }
+
+    .price {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .price-label {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .price strong {
+      font-size: clamp(28px, 3vw, 34px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-visual::before {
+      content: "";
+      position: absolute;
+      width: 118%;
+      aspect-ratio: 1;
+      background: radial-gradient(closest-side, var(--halo), transparent 70%);
+      filter: blur(24px);
+      pointer-events: none;
+    }
+
+    .hero-visual svg {
+      position: relative;
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+    }
+
+    main {
+      counter-reset: section;
+    }
+
+    .section {
+      counter-increment: section;
+      padding: 96px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section h2 {
+      font-size: clamp(24px, 3.2vw, 32px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 32px;
+    }
+
+    .section h2::before {
+      content: counter(section, decimal-leading-zero);
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .pains {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .pain {
+      padding-top: 20px;
+      border-top: 2px solid var(--border);
+    }
+
+    .pain-where {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .pain-text {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .solution {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .solution-text p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 46ch;
+    }
+
+    .solution-text p + p {
+      margin-top: 16px;
+    }
+
+    .solution-visual svg {
+      width: 100%;
+      height: auto;
+    }
+
+    .solution-visual text {
+      font-size: 13px;
+      fill: var(--text-secondary);
+    }
+
+    .stats {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .stats li {
+      padding-top: 20px;
+      border-top: 2px solid var(--border);
+    }
+
+    .stat-value {
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-value small {
+      font-size: 0.36em;
+      font-weight: 500;
+      letter-spacing: 0;
+      margin-left: 4px;
+      color: var(--text-secondary);
+    }
+
+    .stat-label {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .scenes {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .scene {
+      padding: 24px;
+      background: var(--glass);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .scene h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .scene p {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 48px;
+    }
+
+    .specs > div {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .specs dt {
+      flex: none;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .specs dd {
+      font-size: 14px;
+      text-align: right;
+    }
+
+    .reviews {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .review {
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .review-stars {
+      color: var(--accent);
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .review p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .review-author {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .faq {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      max-width: 720px;
+    }
+
+    .faq li {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+    }
+
+    .faq summary {
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq summary::after {
+      content: "+";
+      color: var(--text-secondary);
+      font-weight: 400;
+      transition: transform 0.2s ease;
+    }
+
+    .faq details[open] summary::after {
+      transform: rotate(45deg);
+    }
+
+    .faq p {
+      margin-top: 12px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .box-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px 28px;
+    }
+
+    .box-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .box-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+    }
+
+    .footer {
+      padding: 32px 0 48px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    /* 回到顶部 */
+    .to-top {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      background: var(--bar-bg);
+      backdrop-filter: blur(12px);
+      color: var(--text);
+      font-size: 18px;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      z-index: 20;
+    }
+
+    .to-top.is-visible {
+      opacity: 1;
+      transform: none;
+      pointer-events: auto;
+    }
+
+    /* 入场动画：.reveal 由脚本添加，脚本未执行时内容照常可见 */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal,
+      .to-top {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .anchors a {
+        transition: none;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 64px 0 56px;
+      }
+
+      .hero-visual {
+        max-width: 400px;
+      }
+
+      .solution {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .pains,
+      .scenes,
+      .reviews {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+      }
+
+      .specs {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-visual svg {
+        max-width: 220px;
+      }
+
+      .anchors {
+        gap: 14px;
+      }
+
+      .anchors a {
+        font-size: 13px;
+      }
+
+      .specs dd {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">轻跃</a>
+      <nav class="anchors" aria-label="页面导航">
+        <a href="#pain">痛点</a>
+        <a href="#solution">结构</a>
+        <a href="#data">数据</a>
+        <a href="#scene">场景</a>
+        <a href="#specs">规格</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero" id="top">
+        <div class="hero-text">
+          <p class="eyebrow">运动直饮水杯 · 800ml</p>
+          <h1>轻跃 Fit 800</h1>
+          <p class="lede">一键弹盖直饮，刻度提醒你喝够水。健身、通勤、户外，随手一杯。</p>
+          <p class="price">
+            <span class="price-label">到手价</span>
+            <strong>¥89</strong>
+          </p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 200 260" role="presentation" focusable="false">
+            <defs>
+              <linearGradient id="bottle" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2ec5a8"></stop>
+                <stop offset="1" stop-color="#4a9df5"></stop>
+              </linearGradient>
+              <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#4a9df5" stop-opacity="0.7"></stop>
+                <stop offset="1" stop-color="#2ec5a8" stop-opacity="0.55"></stop>
+              </linearGradient>
+            </defs>
+            <!-- 提环 -->
+            <path d="M80 22 q 20 -18 40 0" fill="none" stroke="url(#bottle)" stroke-width="6" stroke-linecap="round"></path>
+            <!-- 瓶盖 -->
+            <rect x="68" y="26" width="64" height="20" rx="6" fill="url(#bottle)"></rect>
+            <!-- 弹盖拨扣 -->
+            <rect x="94" y="32" width="12" height="8" rx="3" fill="#ffffff" opacity="0.85"></rect>
+            <!-- 杯身（透明） -->
+            <path d="M66 48 L62 230 q 0 8 8 8 L130 238 q 8 0 8 -8 L134 48 Z"
+                  fill="rgba(255,255,255,0.18)" stroke="url(#bottle)" stroke-width="3"></path>
+            <!-- 水位 -->
+            <path d="M63 120 L62 230 q 0 8 8 8 L130 238 q 8 0 8 -8 L133 120 Z" fill="url(#water)"></path>
+            <!-- 水面 -->
+            <path d="M63 120 q 17 -8 34 0 q 17 8 36 0" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7"></path>
+            <!-- 刻度线 -->
+            <g stroke="#ffffff" stroke-width="2" opacity="0.85">
+              <line x1="108" y1="90" x2="126" y2="90"></line>
+              <line x1="112" y1="130" x2="126" y2="130"></line>
+              <line x1="108" y1="170" x2="126" y2="170"></line>
+              <line x1="112" y1="210" x2="126" y2="210"></line>
+            </g>
+            <g fill="#ffffff" font-size="11" opacity="0.85">
+              <text x="72" y="94">800</text>
+              <text x="76" y="134">600</text>
+              <text x="72" y="174">400</text>
+              <text x="76" y="214">200</text>
+            </g>
+            <!-- 杯身高光 -->
+            <path d="M74 60 L72 220" stroke="#ffffff" stroke-width="4" opacity="0.35" stroke-linecap="round"></path>
+          </svg>
+        </div>
+      </section>
+
+      <section class="section" id="pain">
+        <h2>你先遇到的是这些</h2>
+        <ul class="pains">
+          <li class="pain">
+            <p class="pain-where">健身组间</p>
+            <p class="pain-text">拧盖要两只手，手上全是汗又滑，开盖的功夫心率都掉了。</p>
+          </li>
+          <li class="pain">
+            <p class="pain-where">一天下来</p>
+            <p class="pain-text">桌上的杯子看不见剩多少水，经常一忙就是半天没喝，下班嗓子先抗议。</p>
+          </li>
+          <li class="pain">
+            <p class="pain-where">喝完没洗</p>
+            <p class="pain-text">装过运动饮料、咖啡的杯子，转天就一股酸味，普通塑料用两个月就发黄发黏。</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="solution">
+        <h2>一只手就能喝到水</h2>
+        <div class="solution">
+          <div class="solution-text">
+            <p>瓶盖是一键弹扣结构，拇指一按，直饮嘴就弹起，单手、运动中、开车时都能喝到。盖上内置食品级硅胶密封圈，倒置摇晃不漏水；扣回时"咔"一声，密封可靠。</p>
+            <p>杯身用进口 tritan 共聚酯，通透像玻璃却摔不裂，不含 BPA，装咖啡、运动饮料、柠檬水都不串味。杯壁外侧印了 200 / 400 / 600 / 800 ml 四道刻度线，对着桌面一眼看到还剩多少。</p>
+            <p>顶部自带一体式硅胶提环，背包侧袋、瑜伽垫、自行车水壶架都能挂；附赠一条可拆肩带，斜挎出门也不累手。</p>
+          </div>
+          <div class="solution-visual" aria-hidden="true">
+            <svg viewBox="0 0 400 260" role="presentation" focusable="false">
+              <defs>
+                <linearGradient id="struct" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2ec5a8"></stop>
+                  <stop offset="1" stop-color="#4a9df5"></stop>
+                </linearGradient>
+              </defs>
+              <!-- 剖面杯身 -->
+              <path d="M160 40 L150 220 q 0 10 10 10 L240 230 q 10 0 10 -10 L230 40 Z"
+                    fill="rgba(255,255,255,0.15)" stroke="url(#struct)" stroke-width="3"></path>
+              <!-- 弹盖 -->
+              <rect x="156" y="20" width="68" height="22" rx="6" fill="url(#struct)"></rect>
+              <!-- 密封圈 -->
+              <rect x="158" y="42" width="64" height="6" fill="#ffffff" opacity="0.85"></rect>
+              <!-- 直饮嘴 -->
+              <path d="M186 20 q 14 -14 28 0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"></path>
+              <!-- 右侧标注 -->
+              <g fill="none" stroke="url(#struct)" stroke-width="2" opacity="0.8">
+                <line x1="224" y1="31" x2="290" y2="10"></line>
+                <line x1="222" y1="45" x2="290" y2="55"></line>
+                <line x1="240" y1="140" x2="300" y2="140"></line>
+                <line x1="235" y1="220" x2="300" y2="200"></line>
+              </g>
+              <g text-anchor="start">
+                <text x="296" y="14">一键弹扣</text>
+                <text x="296" y="59">硅胶密封圈</text>
+                <text x="306" y="144">tritan 杯身</text>
+                <text x="306" y="204">底部防摔垫</text>
+              </g>
+              <!-- 左侧刻度 -->
+              <g stroke="#ffffff" stroke-width="2" opacity="0.8">
+                <line x1="166" y1="100" x2="182" y2="100"></line>
+                <line x1="166" y1="140" x2="182" y2="140"></line>
+                <line x1="166" y1="180" x2="182" y2="180"></line>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="data">
+        <h2>落到数字上</h2>
+        <ul class="stats">
+          <li>
+            <p class="stat-value">800<small>ml</small></p>
+            <p class="stat-label">标称容量，刚好一天三杯</p>
+          </li>
+          <li>
+            <p class="stat-value">-20<small>~100℃</small></p>
+            <p class="stat-label">耐温范围，装开水不释放</p>
+          </li>
+          <li>
+            <p class="stat-value">IPX6</p>
+            <p class="stat-label">防泼溅，雨淋运动汗湿</p>
+          </li>
+          <li>
+            <p class="stat-value">260<small>g</small></p>
+            <p class="stat-label">空杯重量，比手机还轻</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="scene">
+        <h2>一天都用得上</h2>
+        <ul class="scenes">
+          <li class="scene">
+            <h3>健身房</h3>
+            <p>组间单手弹盖，大口补水；不装热水，摇一摇也不漏进蛋白粉摇杯。</p>
+          </li>
+          <li class="scene">
+            <h3>通勤办公</h3>
+            <p>刻度提醒上午/下午各 400ml，斜挎肩带从地铁到工位不用腾手。</p>
+          </li>
+          <li class="scene">
+            <h3>户外徒步</h3>
+            <p>提环挂背包侧袋，tritan 杯身滚到石头上也不裂，汗手不打滑。</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="specs">
+        <h2>规格参数</h2>
+        <dl class="specs">
+          <div>
+            <dt>容量</dt>
+            <dd>800ml</dd>
+          </div>
+          <div>
+            <dt>杯身材质</dt>
+            <dd>进口 tritan 共聚酯，不含 BPA</dd>
+          </div>
+          <div>
+            <dt>瓶盖 / 密封圈</dt>
+            <dd>PP + 食品级硅胶</dd>
+          </div>
+          <div>
+            <dt>饮用方式</dt>
+            <dd>一键弹盖直饮（可换吸管盖）</dd>
+          </div>
+          <div>
+            <dt>耐温范围</dt>
+            <dd>-20℃ ~ 100℃</dd>
+          </div>
+          <div>
+            <dt>防水等级</dt>
+            <dd>IPX6 防泼溅</dd>
+          </div>
+          <div>
+            <dt>尺寸</dt>
+            <dd>Ø72 × 230 mm</dd>
+          </div>
+          <div>
+            <dt>重量</dt>
+            <dd>空杯约 260g</dd>
+          </div>
+          <div>
+            <dt>附带</dt>
+            <dd>可拆肩带、吸管盖、清洁刷</dd>
+          </div>
+          <div>
+            <dt>颜色</dt>
+            <dd>雾绿 / 雾蓝 / 云朵白</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section" id="reviews">
+        <h2>他们已经在用</h2>
+        <ul class="reviews">
+          <li class="review">
+            <p class="review-stars">★★★★★</p>
+            <p>"健身包里塞了三个月，摔过好几次没裂，刻度印得很清楚，下午看一眼就知道该补多少水。"</p>
+            <p class="review-author">— 阿 K，每周练 4 次</p>
+          </li>
+          <li class="review">
+            <p class="review-stars">★★★★★</p>
+            <p>"办公室之前那个杯子装咖啡两天就有味，这个 tritan 洗完什么味道都不留，弹盖单手操作太香了。"</p>
+            <p class="review-author">— 小岚，程序员</p>
+          </li>
+          <li class="review">
+            <p class="review-stars">★★★★☆</p>
+            <p>"徒步挂背包侧袋正好，就是建议送的肩带再宽一点，装一整瓶水斜挎久了肩膀有点勒。"</p>
+            <p class="review-author">— 老周，周末徒步党</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="faq">
+        <h2>常见问题</h2>
+        <ul class="faq">
+          <li>
+            <details>
+              <summary>能装开水吗？</summary>
+              <p>杯身耐温 100℃，可以装刚烧开的水。但为了防烫，建议先晾到 80℃ 以下再盖盖直饮盖。</p>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>放包里倒置会漏吗？</summary>
+              <p>密封圈 + 弹扣双重锁紧，扣到位后倒置摇晃不漏水。请确保直饮盖完全扣合后再放包。</p>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>可以放洗碗机吗？</summary>
+              <p>杯身可以放洗碗机上层；瓶盖有密封圈和弹扣结构，建议拆下来手洗，避免长期高温加速老化。</p>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>和保温杯有什么区别？</summary>
+              <p>这是单层 tritan 直饮杯，主打轻便、看得到水量、单手喝；不保温，也不推荐装超过 60℃ 的水长时间闷。需要保温请选同品牌保温杯线。</p>
+            </details>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="box">
+        <h2>包装清单</h2>
+        <ul class="box-list">
+          <li>轻跃 Fit 800 杯体 ×1</li>
+          <li>直饮弹盖 ×1（已预装）</li>
+          <li>吸管盖 ×1</li>
+          <li>可拆肩带 ×1</li>
+          <li>杯口清洁刷 ×1</li>
+          <li>快速入门卡 ×1</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">© 2026 轻跃运动 · 本页为演示用商品介绍页，商品与价格均为示例数据。</div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="回到顶部">↑</button>
+
+  <script>
+    (function () {
+      var targets = [].slice.call(document.querySelectorAll('.hero, main .section'));
+      var links = [].slice.call(document.querySelectorAll('.anchors a'));
+      var canObserve = 'IntersectionObserver' in window;
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var toTop = document.querySelector('.to-top');
+
+      if (toTop) {
+        toTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+        });
+      }
+
+      function updateToTop() {
+        if (!toTop) return;
+        if (window.scrollY > 480) {
+          toTop.classList.add('is-visible');
+        } else {
+          toTop.classList.remove('is-visible');
+        }
+      }
+
+      updateToTop();
+
+      if (!canObserve || reduceMotion) return;
+
+      // 滚动进场：.reveal 由脚本添加，脚本不执行时页面照常完整可见
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        });
+      }, { rootMargin: '0px 0px -10% 0px', threshold: 0.08 });
+
+      targets.forEach(function (el) {
+        el.classList.add('reveal');
+        revealObserver.observe(el);
+      });
+
+      var navTargets = [].slice.call(document.querySelectorAll('main .section[id]'));
+      var onScreen = [];
+
+      var navObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var i = onScreen.indexOf(entry.target);
+          if (entry.isIntersecting && i === -1) onScreen.push(entry.target);
+          if (!entry.isIntersecting && i > -1) onScreen.splice(i, 1);
+        });
+
+        var bandY = window.innerHeight / 2;
+        var current = null;
+        onScreen.forEach(function (el) {
+          var r = el.getBoundingClientRect();
+          if (r.top <= bandY && r.bottom >= bandY) current = el;
+        });
+
+        links.forEach(function (link) {
+          if (current && link.getAttribute('href') === '#' + current.id) {
+            link.setAttribute('aria-current', 'true');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      }, { rootMargin: '-45% 0px -45% 0px' });
+
+      navTargets.forEach(function (el) { navObserver.observe(el); });
+
+      // scroll 监听统一走 rAF 节流
+      var ticking = false;
+      window.addEventListener('scroll', function () {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(function () {
+          updateToTop();
+          ticking = false;
+        });
+      }, { passive: true });
+    })();
+  </script>
+</body>
+</html>
